@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gustave · Politique de confidentialité</title>
+<!--
+  Politique de confidentialité de l'app Gustave (URL demandée par Meta, Google Play et l'App Store).
+  À tenir à jour quand l'app collecte une donnée de plus (CLAUDE.md, « Publication »).
+-->
+<style>
+  :root { --bg: #fbf6ee; --card: #fff; --ink: #2a1f1a; --muted: #6f625a; --accent: #c2412d; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #17120f; --card: #241d19; --ink: #f4ece4; --muted: #b9aba0; --accent: #ef6b52; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 56px; }
+  .card { background: var(--card); border-radius: 18px; padding: 24px 22px 28px; box-shadow: 0 8px 30px rgba(0,0,0,.08); }
+  h1 { font-size: 26px; line-height: 1.25; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 28px 0 8px; }
+  p, li { color: var(--ink); }
+  .muted { color: var(--muted); }
+  ul { padding-left: 20px; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 6px; border-bottom: 1px solid rgba(127,127,127,.25); }
+</style>
+</head>
+<body>
+<main>
+<div class="card">
+<h1>Politique de confidentialité de Gustave</h1>
+<p class="muted">Dernière mise à jour : 2 décembre 2026 · <a href="#english">English below</a></p>
+
+<p>Gustave est une app qui propose chaque soir des films et des séries selon ton humeur. Cette page explique
+quelles données elle utilise, pourquoi, où elles vont, et comment les effacer.</p>
+
+<h2>En bref</h2>
+<ul>
+  <li>Sans compte, tout reste sur ton téléphone.</li>
+  <li>Avec un compte, tes goûts, tes notes et tes réglages sont sauvegardés pour te suivre d'un appareil à l'autre.</li>
+  <li>Tes contacts ne quittent jamais ton téléphone : seule une empreinte chiffrée sert à retrouver tes amis.</li>
+  <li>Rien n'est vendu, et aucune publicité n'est affichée.</li>
+  <li>Tu peux supprimer ton compte et toutes ses données depuis l'app, à tout moment.</li>
+</ul>
+
+<h2>Les données utilisées</h2>
+<table>
+  <tr><th>Donnée</th><th>Pourquoi</th><th>Où</th></tr>
+  <tr><td>Tes goûts, notes, commentaires, liste « à voir », séries en cours, réglages</td>
+      <td>Choisir les films du soir ; avec un compte, les retrouver sur tes autres appareils</td>
+      <td>Ton téléphone ; avec un compte, ton espace sur le serveur</td></tr>
+  <tr><td>Adresse e-mail et identifiant de connexion (e-mail, Google, Facebook ou Apple)</td>
+      <td>Créer ton compte et t'y connecter</td><td>Serveur (Supabase)</td></tr>
+  <tr><td>Pseudo, avatar, portrait de cinéphile</td>
+      <td>Permettre à tes amis de te trouver et de te reconnaître</td><td>Serveur, visible de tes amis</td></tr>
+  <tr><td>Empreintes (SHA-256) des e-mails et numéros de ton carnet d'adresses, si tu l'autorises</td>
+      <td>Te dire lesquels de tes contacts utilisent Gustave. Les adresses et numéros eux-mêmes ne sont jamais envoyés</td>
+      <td>Empreintes comparées sur le serveur</td></tr>
+  <tr><td>Avec Facebook : ton nom, ton e-mail et, si tu l'acceptes, la liste de tes amis Facebook qui utilisent aussi Gustave</td>
+      <td>Te connecter, et te suggérer ces amis</td><td>Serveur</td></tr>
+  <tr><td>Ta position, seulement quand tu touches « Autour de moi »</td>
+      <td>Trouver les cinémas et les séances proches</td>
+      <td>Envoyée aux services de cartes et de séances ci-dessous, jamais gardée sur le serveur de Gustave</td></tr>
+  <tr><td>Jeton de notification du téléphone</td>
+      <td>T'envoyer les notifications que tu as activées (amis proches, demandes d'amis)</td><td>Serveur, Firebase</td></tr>
+  <tr><td>Statistiques anonymes d'usage et de plantage, seulement si tu les acceptes</td>
+      <td>Corriger les bugs et améliorer l'app</td><td>PostHog (serveurs en Union européenne)</td></tr>
+</table>
+<p>Ce que tes amis voient : tes notes et commentaires seulement si tu les partages (réglage « Partager mes notes avec mes amis »),
+et jamais les notes que tu as cachées.</p>
+
+<h2>Les services utilisés</h2>
+<ul>
+  <li><strong>Supabase</strong> : comptes et sauvegarde des données.</li>
+  <li><strong>Google Firebase</strong> : notifications push.</li>
+  <li><strong>Resend</strong> : e-mails de notification, si tu les as activés.</li>
+  <li><strong>PostHog</strong> : statistiques anonymes, si tu les acceptes.</li>
+  <li><strong>The Movie Database (TMDB)</strong> et <strong>OMDb</strong> : informations et affiches des films.
+      Ils ne reçoivent aucune donnée personnelle.</li>
+  <li><strong>OpenStreetMap (Overpass)</strong>, <strong>Géoplateforme de l'IGN</strong> et <strong>AlloCiné</strong> :
+      cinémas et séances proches, à partir de la position ou de la ville que tu choisis.</li>
+  <li><strong>Google, Facebook, Apple</strong> : connexion, seulement si tu choisis ce moyen.</li>
+</ul>
+
+<h2>Combien de temps</h2>
+<p>Les données de ton compte sont gardées tant que le compte existe. Quand tu le supprimes, elles sont effacées du
+serveur immédiatement. Les e-mails de notification déjà envoyés sont effacés régulièrement, au plus tard
+30 jours après la suppression du compte.</p>
+
+<h2>Tes droits</h2>
+<p>Tu peux consulter, corriger ou effacer tes données, et retirer ton accord à tout moment : depuis l'app
+(Mon profil &gt; Compte et synchro, réglages de notifications et de confidentialité), ou en écrivant à
+<a href="mailto:app.gustave@gmail.com">app.gustave@gmail.com</a>. Tu peux aussi saisir la CNIL (<a href="https://www.cnil.fr">cnil.fr</a>).</p>
+<p>Pour tout effacer : <a href="../suppression-donnees/">supprimer mes données</a>.</p>
+
+<h2>Enfants</h2>
+<p>La création d'un compte est réservée aux personnes de 15 ans et plus (majorité numérique en France). Le mode
+« Enfants » ne propose que des films adaptés et ne collecte rien de plus.</p>
+
+<h2 id="english">English</h2>
+<p>Gustave suggests films and series every evening based on your mood. Without an account, everything stays on
+your phone. With an account, your tastes, ratings and settings are stored on our server (Supabase) so they follow
+you across devices. Your contacts never leave your phone: only SHA-256 hashes are compared to find friends who use
+Gustave. With Facebook Login we receive your name, email and, if you allow it, the list of your Facebook friends who
+also use Gustave. Your location is only used when you ask for nearby cinemas and is never stored by Gustave.
+Anonymous usage statistics (PostHog, EU) are only sent if you opt in. We never sell data and show no ads.
+You can delete your account and all its data from the app (My profile &gt; Account &amp; sync &gt; Delete my account),
+see <a href="../suppression-donnees/">how to delete your data</a>, or write to <a href="mailto:app.gustave@gmail.com">app.gustave@gmail.com</a>.</p>
+</div>
+</main>
+</body>
+</html>
